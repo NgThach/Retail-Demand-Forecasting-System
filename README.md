@@ -90,8 +90,4 @@ Kết quả chi tiết được trực quan hóa và lưu sẵn trong thư mục
 - Đồ thị quá trình hội tụ (Loss curve): `plots/Loss_LSTm.png`
 - Đồ thị dự báo cho 10 cửa hàng: `plots/Final_10_Stores.png`
 - Biểu đồ phân phối sai số thặng dư (Residuals): `plots/Final_Res.png`
-
-**Lưu ý:** Tất cả các đồ thị trên được trích xuất trực tiếp từ đầu ra của các cell trong Jupyter Notebooks nhằm mục đích đưa vào báo cáo tiện lợi hơn.
-
 ---
-*Dự án được sắp xếp và quản lý gọn gàng để dễ dàng mở rộng và thử nghiệm với các phương pháp nén chuỗi thời gian tiên tiến hơn (Transformer, Temporal Convolutional Networks).*
